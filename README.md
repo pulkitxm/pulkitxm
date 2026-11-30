@@ -27,7 +27,7 @@ I try to write the post I wish I'd found mid-debug. Recent ones:
 - [My First Talk: Claude Directory](https://pulkit.blog/my-first-talk/)
 
 
-→ All of it lives at **[pulkit.page](https://pulkit.page)**. I also talked through a lot of this on a podcast with **Harkirat Singh**!!
+→ All of it lives at **[pulkit.page](https://pulkit.page)**. I also talked through a lot of this on a podcast with **[@hkirat](https://github.com/hkirat)**!!
 
 [<img src="./media/pod.png" width="500" />](https://youtu.be/tmITb7u662M)
 ---
